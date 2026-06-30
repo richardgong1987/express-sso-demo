@@ -1,0 +1,7 @@
+.idea
+node_modules
+.claude
+pnpm-lock.yaml
+.env
+package-lock.json
+CLAUDE.md
